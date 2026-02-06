@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <ImageView
+            android:id="@+id/imgCat"
+            android:layout_width="300dp"
+            android:layout_height="200dp"
+            android:src="@drawable/cat"
+            android:scaleType="centerCrop"
+            android:layout_gravity="center"
+            android:contentDescription="Pisica"/>
+        <Button
+            android:id="@+id/btnCat"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Cat Sound"
+            android:layout_gravity="center"
+            android:layout_marginBottom="16dp"/>
+
+        <ImageView
+            android:id="@+id/imgDog"
+            android:layout_width="300dp"
+            android:layout_height="200dp"
+            android:src="@drawable/dog"
+            android:scaleType="centerCrop"
+            android:layout_gravity="center"
+            android:contentDescription="Dog"/>
+        <Button
+            android:id="@+id/btnDog"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Dog Sound"
+            android:layout_gravity="center"
+            android:layout_marginBottom="16dp"/>
+
+        <ImageView
+            android:id="@+id/imgMice"
+            android:layout_width="300dp"
+            android:layout_height="200dp"
+            android:src="@drawable/mice"
+            android:scaleType="centerCrop"
+            android:layout_gravity="center"
+            android:contentDescription="Mice"/>
+        <Button
+            android:id="@+id/btnMice"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Mice Sound"
+            android:layout_gravity="center"
+            android:layout_marginBottom="16dp"/>
+
+        <ImageView
+            android:id="@+id/imgDonkey"
+            android:layout_width="300dp"
+            android:layout_height="200dp"
+            android:src="@drawable/magar"
+            android:scaleType="centerCrop"
+            android:layout_gravity="center"
+            android:contentDescription="Donkey"/>
+        <Button
+            android:id="@+id/btnDonkey"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Donkey Sound"
+            android:layout_gravity="center"
+            android:layout_marginBottom="16dp"/>
+
+        <Button
+            android:id="@+id/btnNextPage"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Next Page"
+            android:layout_gravity="center"
+            android:layout_marginTop="24dp"/>
+
+    </LinearLayout>
+</ScrollView>
